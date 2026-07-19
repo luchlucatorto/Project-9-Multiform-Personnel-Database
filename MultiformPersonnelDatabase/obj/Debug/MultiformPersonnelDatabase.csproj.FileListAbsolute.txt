@@ -1,0 +1,13 @@
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\bin\Debug\Personnel.mdf
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\bin\Debug\Personnel_log.ldf
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\bin\Debug\MultiformPersonnelDatabase.exe.config
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\bin\Debug\MultiformPersonnelDatabase.exe
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\bin\Debug\MultiformPersonnelDatabase.pdb
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\obj\Debug\MultiformPersonnelDatabase.csproj.AssemblyReference.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\obj\Debug\MultiformPersonnelDatabase.Form1.resources
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\obj\Debug\MultiformPersonnelDatabase.Form2.resources
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\obj\Debug\MultiformPersonnelDatabase.Properties.Resources.resources
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\obj\Debug\MultiformPersonnelDatabase.csproj.GenerateResource.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\obj\Debug\MultiformPersonnelDatabase.csproj.CoreCompileInputs.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\obj\Debug\MultiformPersonnelDatabase.exe
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 9\MultiformPersonnelDatabase\MultiformPersonnelDatabase\obj\Debug\MultiformPersonnelDatabase.pdb
